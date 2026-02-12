@@ -1,0 +1,32 @@
+TABLE: candidates
+- candidate_id
+- gender
+- graduation_year
+- college_tier
+- years_experience
+
+
+TABLE: skills
+- skill_id
+- skill_name
+
+
+TABLE: candidate_skills
+- candidate_id
+- skill_id
+- skill_level
+
+
+TABLE: jobs
+- job_id
+- role
+- min_experience
+
+
+TABLE: applications
+- application_id
+- candidate_id
+- job_id
+- applied_date
+- shortlisted
+- rejection_reason
